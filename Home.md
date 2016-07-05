@@ -1,7 +1,6 @@
 Welcome to the openpde wiki!
 
 # Library Design
-5 main classes
 1. Mesh
 2. Field
 3. Integrator
